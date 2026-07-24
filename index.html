@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathews Jaji | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portifolio.css">
+    <script src="https://kit.fontawesome.com/dee1927f7e.js" crossorigin="anonymous"></script>
+    <script src="portifolio.js" defer></script>
+</head>
+<body>
+   <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                MJ
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="#home"
+                        class="active">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#services">Services</a></li>
+
+                <li><a href="#portifolio">Portifolio</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-container">
+
+            <div class="hero-text">
+
+                <h3>Hi, I'm</h3>
+
+                <h1>
+                    Mathews
+                    <span>Jaji</span>
+                </h1>
+
+                <h2>
+                    Web Developer
+                </h2>
+
+                <p>
+
+                    I build responsive and user-friendly websites
+                    with clean code and beautiful modern designs.
+
+                </p>
+
+                <div class="buttons">
+
+                    <a href="images/Mathews Jaji _CV.pdf" download
+                        class="btn-primary">
+
+                        Download CV
+
+                    </a>
+
+                    <a href="contact.html"
+                        class="btn-secondary">
+
+                        Contact Me
+
+                    </a>
+
+                </div>
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="images/jaji2.jpg"
+                    alt="Mathew">
+
+            </div>
+
+        </div>
+
+    </section>
+
+ <!---------------About section---------------->
+
+    <section id="about">
+        <div class="about-container">
+            <div class="about-row">
+                <div class="about-col-1">
+                   <img src="images/jaji1.jpg">
+                </div>
+                <div class="about-col-2">
+                   <h1 class="about-tittle">About Me</h1>
+                   <p>I am a System Support Engineer and Educator with a 
+                    Bachelor of Education (Science) from the University of Malawi, where I specialized in Computer Science
+                    with a minor in Statistics. I am currently serving as a part-time Assistant Lecturer in the Department of Science, Mathematics and Technology Education, 
+                    teaching computing-related courses while supporting students in programming and practical laboratory sessions. 
+                    My professional interests include software development, health information systems, digital transformation, and eHealth interoperability, 
+                    with experience in technologies such as DHIS2 and web development. I am is committed to applying technology to improve education and information management while contributing to research and innovation in ICT and health information systems.
+                    Inaddition, I am currently pursuing a master of Science degree (second year).
+                    </p>
+                    <div class="tab-tittes">
+                        <p class="tab-links active-link" onclick="openTab('skills')">Skills</p>
+                        <p class="tab-links" onclick="openTab('experience')">Experience</p>
+                        <p class="tab-links" onclick="openTab('education')">Education</p>
+                    </div>
+                     <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UX/UI</span><br>Designing Web/App interfaces</li>
+                            <li><span>Web Development</span><br>Web App Development</li>
+                            <li><span>DHIS2 configuration</span><br>Configuring DHIS2 to suit needs</li>
+                        </ul>
+                        </ul>
+                     </div>
+
+                     <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2023 - present</span><br>UNDP IDTM4M Digital Advocate</li>
+                            <li><span>2022 - present</span><br>Systems Support Engineer - iCHIS</li>
+                            <li><span>2021 - present</span><br>Part-time staff Associate - UNIMA</li>
+                        </ul>
+                        </ul>
+                     </div>
+
+                     <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2026</span><br>MSC Informatics - Pending </li>
+                            <li><span>2023</span><br>DHIS2 Professional Certificates</li>
+                            <li><span>2020</span><br>BED Science - UNIMA</li>
+                        </ul>
+                        </ul>
+                     </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-----------------------Services section------------------------------->
+
+    <section id="services">
+          <div class="container">
+              <h1 class="about-tittle">My Services</h1>
+              <div class="services-list">
+                 <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>I am a professional web designer who specializes in creating clean layouts, 
+                       responsive mobile pages, and intuitive user navigation. 
+                       I builds modern, user-friendly websites that enhance a brand's online presence, 
+                       ensuring seamless performance across all digital devices.</p>
+                    <a href="">Learn more</a>
+                 </div>
+
+                 <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>I am a skilled UI/UX designer who focuses on creating 
+                       beautiful interfaces and seamless digital experiences using Figma and Adobe XD. 
+                       He shapes how users interact with websites by combining visual design with 
+                       deep research into
+                       user behavior. </p>
+                    <a href="#">Learn more</a>
+                 </div>
+
+                 <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>App Design</h2>
+                    <p>I am a skilled UI/UX designer who focuses on creating beautiful interfaces and 
+                       seamless mobile app experiences using Figma and Adobe XD for Android platforms. 
+                       I shape how users interact with applications by combining visual design with deep research. 
+                       </p>
+                    <a href="#">Learn more</a>
+                 </div>
+              </div>
+          </div>
+
+    </section>
+
+    <!---------------------------Portifolio section--------------->
+
+    <section id="portifolio">
+       <div class="container">
+        <h1 class="sub-tittle">My Work</h1>
+        <div class="work-list">
+           <div class="work">
+            <img src="images/work-1.png">
+            <div class="layer">
+                <h3>Social Media App</h3>
+                <p>Designed a vibrant networking platform prioritizing real-time messaging, 
+                   seamless media sharing, and custom user profiles.Built interactive prototypes 
+                   in Figma to perfect the gesture-based navigation
+                   and feed transitions</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+           </div>
+           <div class="work">
+            <img src="images/work-2.png">
+            <div class="layer">
+                <h3>Music App</h3>
+                <p>Created an immersive audio streaming interface featuring personalized playlists, 
+                   dark-mode layouts, and minimalist playback controls.Optimized touch targets for effortless
+                   one-handed use while walking or exercising</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+           </div>
+           <div class="work">
+            <img src="images/work-3.png">
+            <div class="layer">
+                <h3>Online Shopping App</h3>
+                <p>Developed a high-converting e-commerce flow from advanced product
+                   filtering to a frictionless, secure one-click checkout process.Conducted 
+                   extensive usability testing to eliminate friction points during the payment gateway selection.</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+           </div>
+        </div>
+        <a href="#" class="see-more-btn">See more</a>
+      </div>
+    </section>
+
+    <!----------------------Contact section-------------------------------->
+
+   <section id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-tittle">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>jajimedicus@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i>0991459552</p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="images/Mathews Jaji _CV.pdf" download class="btn btn2 dn1">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+   </section>
+    <div class="copyright">
+        <p>Copyright  ©  2026   <span>Mathews</span></p>
+    </div>
+
+    <script>
+	const scriptURL = 'YOUR_SCRIPT_URL'
+	const form = document.forms['YOUR_FORM_NAME']
+
+	form.addEventListener('submit', e => {
+		e.preventDefault()
+		fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+			.then(response => response.json())
+			.then(response => console.log('Success!', response))
+			.catch(error => console.error('Error!', error.message))
+	})
+</script>
+</body>
+</html>
